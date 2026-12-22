@@ -1,0 +1,6 @@
+requests
+pandas
+SQLAlchemy
+PyMySQL
+cryptography
+notebook
